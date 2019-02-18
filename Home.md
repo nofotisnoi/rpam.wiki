@@ -4,6 +4,6 @@ This site collects a series of articles on the RPaM project (Representation Powe
 
 All the work done herein is ongoing, so please do not take it seriously.
 
-If you're interested in contributed create an issue.
+If you're interested in contributing please create an issue.
 
 
